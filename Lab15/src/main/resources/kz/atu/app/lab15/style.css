@@ -1,0 +1,22 @@
+.top-bar {
+    -fx-background-color: #f4f4f4;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 0 0 1 0;
+}
+.side-panel {
+    -fx-background-color: #fafafa;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 0 0 0 1;
+}
+.header-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.btn-primary {
+    -fx-background-color: #2b7de9;
+    -fx-text-fill: white;
+}
+.btn-danger {
+    -fx-background-color: #d9534f;
+    -fx-text-fill: white;
+}
